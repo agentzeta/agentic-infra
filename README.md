@@ -41,4 +41,4 @@ This repository contains independent diagnostics and measurement experiments. Th
 
 ## Contact
 
-Arifa Khan · frontierstack@proton.me
+frontierstack@proton.me
